@@ -1,2 +1,1 @@
-# sanaa-daily-store
-Sanaa Daily — affordable everyday African fashion storefront for Kenya and worldwide.
+# Sanaa Daily Storefront\n\nA mobile-friendly static storefront for Sanaa Daily, hosted with GitHub Pages.\n\n## Launch checklist\n- Add the business WhatsApp number and activate order links.\n- Replace preview collection categories with verified products, prices, sizes and supplier availability.\n- Confirm delivery fees, timelines and return terms before accepting orders.\n\nThe current site intentionally does not claim live inventory or confirmed prices.\n
